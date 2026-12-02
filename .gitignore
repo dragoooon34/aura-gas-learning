@@ -12,6 +12,7 @@
 /.vs/
 /.vscode/
 /.idea/
+*.DotSettings.user
 *.VC.db
 *.VC.opendb
 *.opensdf
